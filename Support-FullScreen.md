@@ -1,5 +1,3 @@
-Support FullScreen
-kou_yeung edited this page on 20 Jul 2019 · 3 revisions
 if you want to support fullscreen.
 
 you can edit the index.html when you build it.
@@ -47,3 +45,4 @@ for Unity2019
 ↓
 
 <div class="fullscreen" onclick="document.getElementById('webgl-content').requestFullscreen()"></div>
+
