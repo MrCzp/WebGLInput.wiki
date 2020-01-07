@@ -3,7 +3,6 @@ if you want to support fullscreen.
 you can edit the index.html when you build it.
 
 for Unity2017 & Unity2018
-
 1.give a "id" and "size" to webgl-content.
 <div class="webgl-content">
 
